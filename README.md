@@ -1,4 +1,4 @@
-# 📝 Collabify
+# 📝 WeNote
 
 A modern, collaborative document editing platform inspired by Google Docs.  
 Experience real-time editing, live presence, notifications, and a beautiful, accessible UI.
@@ -175,8 +175,8 @@ LIVEBLOCKS_SECRET_KEY=your_liveblocks_secret_key
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/Collabify.git
-   cd Collabify/google_doc
+   git clone https://github.com/yourusername/WeNote.git
+   cd WeNote/google_doc
    ```
 
 2. **Install dependencies:**
